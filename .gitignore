@@ -1,0 +1,9 @@
+# Database credentials
+/config.properties
+
+# Build files
+/build/
+/dist/
+
+# NetBeans private settings
+/nbproject/private/
